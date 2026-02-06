@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galletas Dark - Pedidos WhatsApp</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo"><i class="fas fa-cookie"></i> GALLETAS</a>
+            <ul class="nav-links">
+                <li><a href="#packs">Packs Ahorro</a></li>
+                <li><a href="#menu">Variedades</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container hero-container">
+            <div class="hero-text">
+                <span class="badge">🌑 Edición Dark</span>
+                <h1>El Lado Oscuro del Placer</h1>
+                <p>Nuestras famosas galletas artesanales. Selecciona tus favoritas abajo y envíanos tu pedido directo
+                    por WhatsApp.</p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn btn-primary">Ver Sabores</a>
+                </div>
+            </div>
+
+        </div>
+    </header>
+
+    <section id="packs" class="packs-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>¡Ahorra Automáticamente!</h2>
+                <p>Tú añade galletas, nosotros aplicamos el mejor pack</p>
+            </div>
+
+            <div class="packs-grid">
+                <div class="pack-card">
+                    <div class="pack-badge">3 Uds</div>
+                    <h3>Pack Degustación</h3>
+                    <p class="pack-price">4.50€</p>
+                    <p class="pack-desc">Ideal para probar</p>
+                </div>
+
+                <div class="pack-card">
+                    <div class="pack-badge">6 Uds</div>
+                    <h3>Pack Compartir</h3>
+                    <p class="pack-price">8.00€</p>
+                    <p class="pack-desc">Perfecto para dos</p>
+                </div>
+
+                <div class="pack-card featured">
+                    <div class="pack-badge">12 Uds</div>
+                    <h3>Pack Fiesta</h3>
+                    <p class="pack-price">16.00€</p>
+                    <p class="pack-desc">El más popular</p>
+                </div>
+
+                <div class="pack-card">
+                    <div class="pack-badge">24 Uds</div>
+                    <h3>Pack Evento</h3>
+                    <p class="pack-price">30.00€</p>
+                    <p class="pack-desc">Para los muy fans</p>
+                </div>
+            </div>
+
+            <div class="packs-info-box">
+                <i class="fas fa-magic"></i>
+                <span>Simplemente añade galletas sueltas al pedido. El sistema agrupará automáticamente tus galletas en
+                    los packs más económicos.</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu" class="varieties">
+        <div class="container">
+            <div class="section-title">
+                <h2>Galletas Individuales</h2>
+                <p>Precio unidad: 2,00€</p>
+            </div>
+
+            <div class="grid-menu">
+                <div class="card">
+                    <div class="card-img"><img src="img/choco-almendra.png" alt="Cookie"></div>
+                    <div class="card-body">
+                        <h3>Choco Almendra</h3>
+                        <p>Negro intenso y almendras.</p>
+                        <div class="price-row">
+                            <span class="unit-price">2.00€</span>
+                            <button class="btn-add" onclick="addToCart('Choco Almendra', 2.00)">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-img"><img src="img/red-velvet.png" alt="Cookie"></div>
+                    <div class="card-body">
+                        <h3>Red Velvet</h3>
+                        <p>Rojo pasión y chocolate blanco.</p>
+                        <div class="price-row">
+                            <span class="unit-price">2.00€</span>
+                            <button class="btn-add" onclick="addToCart('Red Velvet', 2.00)">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-img"><img src="img/happy-hippo.png" alt="Cookie"></div>
+                    <div class="card-body">
+                        <h3>Happy Hippo</h3>
+                        <p>Con Kinder y avellana.</p>
+                        <div class="price-row">
+                            <span class="unit-price">2.00€</span>
+                            <button class="btn-add" onclick="addToCart('Happy Hippo', 2.00)">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-img"><img src="img/ferrero.png" alt="Cookie"></div>
+                    <div class="card-body">
+                        <h3>Ferrero</h3>
+                        <p>El clásico bombón.</p>
+                        <div class="price-row">
+                            <span class="unit-price">2.20€</span>
+                            <button class="btn-add" onclick="addToCart('Ferrero', 2.00)">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-img"><img src="img/lotus.png" alt="Cookie"></div>
+                    <div class="card-body">
+                        <h3>Lotus</h3>
+                        <p>Caramelo y canela.</p>
+                        <div class="price-row">
+                            <span class="unit-price">2.20€</span>
+                            <button class="btn-add" onclick="addToCart('Lotus', 2.00)">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-img"><img src="img/oreo.png" alt="Cookie"></div>
+                    <div class="card-body">
+                        <h3>Oreo</h3>
+                        <p>Doble galleta, doble placer.</p>
+                        <div class="price-row">
+                            <span class="unit-price">2.00€</span>
+                            <button class="btn-add" onclick="addToCart('Oreo', 2.00)">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-img"><img src="img/choco-barrita.png" alt="Cookie"></div>
+                    <div class="card-body">
+                        <h3>Choco Barrita</h3>
+                        <p>Deliciosa barrita de chocolate.</p>
+                        <div class="price-row">
+                            <span class="unit-price">2.00€</span>
+                            <button class="btn-add" onclick="addToCart('Choco Barrita', 2.00)">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-img"><img src="img/choco-blanco-avellana.png" alt="Cookie"></div>
+                    <div class="card-body">
+                        <h3>Choco Blanco Avellana</h3>
+                        <p>Chocolate blanco con avellanas crujientes.</p>
+                        <div class="price-row">
+                            <span class="unit-price">2.00€</span>
+                            <button class="btn-add" onclick="addToCart('Choco Blanco Avellana', 2.00)">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-img"><img src="img/choco-negro.png" alt="Cookie"></div>
+                    <div class="card-body">
+                        <h3>Choco Negro</h3>
+                        <p>Para los amantes del cacao puro.</p>
+                        <div class="price-row">
+                            <span class="unit-price">2.00€</span>
+                            <button class="btn-add" onclick="addToCart('Choco Negro', 2.00)">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-img"><img src="img/cookie-monster.png" alt="Cookie"></div>
+                    <div class="card-body">
+                        <h3>Monstruo de las galletas</h3>
+                        <p>Monstruosamente deliciosa.</p>
+                        <div class="price-row">
+                            <span class="unit-price">2.00€</span>
+                            <button class="btn-add" onclick="addToCart('Monstruo de las galletas', 2.00)">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-img"><img src="img/filipinos.png" alt="Cookie"></div>
+                    <div class="card-body">
+                        <h3>Filipinos</h3>
+                        <p>Con crujientes Filipinos blancos.</p>
+                        <div class="price-row">
+                            <span class="unit-price">2.00€</span>
+                            <button class="btn-add" onclick="addToCart('Filipinos', 2.00)">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card-img"><img src="img/lacasitos.png" alt="Cookie"></div>
+                    <div class="card-body">
+                        <h3>Lacasitos</h3>
+                        <p>Alegría de colores y chocolate.</p>
+                        <div class="price-row">
+                            <span class="unit-price">2.00€</span>
+                            <button class="btn-add" onclick="addToCart('Lacasitos', 2.00)">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <footer>
+        <div class="container">
+            <div class="copyright">
+                <p>&copy; 2026 Galletas. Hecho con amor.</p>
+                <p style="margin-top: 10px; font-size: 0.8rem; color: #666;">Created by <strong
+                        style="color: var(--gold-primary);">PeperreLabs</strong></p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="cart-float" id="main-cart-btn">
+        <div class="cart-summary-panel" id="cart-panel">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                <strong style="font-size: 0.9rem;">Tu Pedido</strong>
+                <button class="btn-clear" onclick="clearCart(event)">Vaciar</button>
+            </div>
+
+            <div id="cart-items-list">
+                <p style="font-size: 0.8rem; opacity: 0.6;">No has elegido galletas aún...</p>
+            </div>
+
+            <div class="cart-total-info">
+                <span id="applied-offer-text" class="offer-applied"></span>
+                <div style="display: flex; justify-content: space-between; font-weight: bold;">
+                    <span>Total:</span>
+                    <span id="cart-total-price">0.00€</span>
+                </div>
+            </div>
+
+            <button class="btn btn-primary" onclick="checkoutWhatsApp()"
+                style="width: 100%; margin-top: 10px; padding: 8px;">
+                Confirmar por WhatsApp
+            </button>
+        </div>
+
+        <div class="cart-header-main" onclick="toggleCart(event)">
+            <div>
+                <i class="fab fa-whatsapp"></i>
+                <span id="cart-count-badge"
+                    style="background: white; color: #25D366; padding: 2px 7px; border-radius: 10px; font-size: 0.8rem; font-weight: bold; margin-left: 5px;">0</span>
+            </div>
+            <span style="font-weight: bold; font-size: 0.9rem;padding-left: 4px;">PEDIR AHORA</span>
+        </div>
+    </div>
+
+    <script>
+        let cart = [];
+        const phoneNumber = "34659138516";
+        const PACK_PRICES = { 24: 30.00, 12: 16.00, 6: 8.00, 3: 4.50 };
+
+        function toggleCart(event) {
+            event.stopPropagation();
+            document.getElementById('cart-panel').classList.toggle('active');
+        }
+
+        // Cerrar panel si se hace click fuera
+        window.onclick = function () {
+            document.getElementById('cart-panel').classList.remove('active');
+        }
+
+        function clearCart(event) {
+            event.stopPropagation();
+            cart = [];
+            updateCartUI();
+        }
+
+        function addToCart(productName, price) {
+            cart.push({ name: productName, price: price });
+            // Mostrar el panel brevemente al añadir
+            const panel = document.getElementById('cart-panel');
+            panel.classList.add('active');
+            updateCartUI();
+        }
+
+        function calculateOptimizedTotal(items) {
+            let count = items.length;
+            let totalPrice = 0;
+            let breakdown = [];
+            let remainingItems = [...items].sort((a, b) => a.price - b.price);
+
+            const packs = [24, 12, 6, 3];
+            packs.forEach(size => {
+                if (count >= size) {
+                    const numPacks = Math.floor(count / size);
+                    totalPrice += numPacks * PACK_PRICES[size];
+                    count -= numPacks * size;
+                    breakdown.push(`${numPacks} Pack(${size})`);
+                    remainingItems.splice(0, numPacks * size);
+                }
+            });
+
+            if (count > 0) {
+                const loosePrice = remainingItems.slice(0, count).reduce((sum, item) => sum + item.price, 0);
+                totalPrice += loosePrice;
+                breakdown.push(`${count} suelta(s)`);
+            }
+
+            return { total: totalPrice, text: breakdown.join(" + ") };
+        }
+
+        function updateCartUI() {
+            const countBadge = document.getElementById('cart-count-badge');
+            const listContainer = document.getElementById('cart-items-list');
+            const totalDisplay = document.getElementById('cart-total-price');
+            const offerDisplay = document.getElementById('applied-offer-text');
+
+            countBadge.innerText = cart.length;
+
+            if (cart.length === 0) {
+                listContainer.innerHTML = '<p style="font-size: 0.8rem; opacity: 0.6;">No has elegido galletas aún...</p>';
+                totalDisplay.innerText = "0.00€";
+                offerDisplay.innerText = "";
+                return;
+            }
+
+            // Agrupar por nombre para el resumen
+            const summary = {};
+            cart.forEach(item => summary[item.name] = (summary[item.name] || 0) + 1);
+
+            listContainer.innerHTML = "";
+            for (const [name, qty] of Object.entries(summary)) {
+                listContainer.innerHTML += `
+                    <div class="cart-summary-item">
+                        <span>${name}</span>
+                        <span>x${qty}</span>
+                    </div>`;
+            }
+
+            const optimized = calculateOptimizedTotal(cart);
+            totalDisplay.innerText = optimized.total.toFixed(2) + "€";
+            offerDisplay.innerText = "Oferta: " + optimized.text;
+        }
+
+        function checkoutWhatsApp() {
+            if (cart.length === 0) return;
+
+            const flavorSummary = {};
+            cart.forEach(item => flavorSummary[item.name] = (flavorSummary[item.name] || 0) + 1);
+            const optimized = calculateOptimizedTotal(cart);
+
+            let message = "Hola, deseo realizar el siguiente pedido:\n\n";
+            for (const [name, qty] of Object.entries(flavorSummary)) {
+                message += `- ${qty} x ${name}\n`;
+            }
+
+            message += `\nTotal unidades: ${cart.length}\n`;
+            message += `Oferta aplicada: ${optimized.text}\n`;
+            message += `TOTAL: ${optimized.total.toFixed(2)} EUROS\n\n`;
+            message += "Espero su respuesta para confirmar pedido.";
+
+            window.open(`https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`, '_blank');
+        }
+    </script>
+</body>
+
+</html>
